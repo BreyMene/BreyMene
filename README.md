@@ -4,7 +4,7 @@
 
 ### Seguridad de la información & GRC · Del código al cumplimiento
 
-Tecnólogo en Desarrollo de Software · Estudiante de Ingeniería de Sistemas en el ITM · Medellín, Colombia 🇨🇴
+Tecnólogo en Desarrollo de Software · Estudiante de Ingeniería de Sistemas · Colombia 🇨🇴
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-breymene-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/breymene)
 [![Portafolio](https://img.shields.io/badge/Portafolio-breymene.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://breymene.vercel.app)
