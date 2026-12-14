@@ -80,7 +80,7 @@ Backend modular que procesa PDF, TXT y Markdown, aplica OCR cuando se requiere y
 ## 🧪 Más cosas en el laboratorio
 
 - [Proxy-Animation](https://github.com/BreyMene/Proxy-Animation): animación en Python con Manim que muestra algunos tipos de proxy.
-- [4-In-a-Row](https://github.com/BreyMene/4-In-a-Row): Java.
+- [4-In-a-Row](https://github.com/BreyMene/4-In-a-Row): Mi primer Proyecto en este mundo.
 - [Localizacion](https://github.com/BreyMene/Localizacion): C#.
 - [Rubricas-ITM](https://github.com/BreyMene/Rubricas-ITM): Vue.
 
